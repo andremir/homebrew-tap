@@ -7,23 +7,23 @@ class Portmem < Formula
 
   on_macos do
     on_arm do
-      url "https://registry.npmjs.org/@portmem/cli-darwin-arm64/-/cli-darwin-arm64-0.2.0.tgz"
-      sha256 "7dbc6b549b14002cb55606649fc91affeea8467e9dc2af7ba91259625726b85e"
+      url "https://registry.npmjs.org/@portmem/cli-darwin-arm64/-/cli-darwin-arm64-0.2.1.tgz"
+      sha256 "ed9a873c71cb24a24354f435ea4b3822adcec3884d5f5835a2b0a40bf09889fd"
     end
     on_intel do
-      url "https://registry.npmjs.org/@portmem/cli-darwin-x64/-/cli-darwin-x64-0.2.0.tgz"
-      sha256 "ba5b69851784300e3e60a8abe12b87595265b59741ce5d5be86d728f768fbe87"
+      url "https://registry.npmjs.org/@portmem/cli-darwin-x64/-/cli-darwin-x64-0.2.1.tgz"
+      sha256 "43bbedd48fa047a1730b7ec331e6603d04223d0cd0078d339d65b28cf53a1c8f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://registry.npmjs.org/@portmem/cli-linux-arm64/-/cli-linux-arm64-0.2.0.tgz"
-      sha256 "506d177b125b377b5c728c7f1f45f8f894e0aaa7363302e2ce941bc82e2ae969"
+      url "https://registry.npmjs.org/@portmem/cli-linux-arm64/-/cli-linux-arm64-0.2.1.tgz"
+      sha256 "5b659d04a42c7b878cf8fffa032d09ef760170b387c49efe1e7861a47afab24d"
     end
     on_intel do
-      url "https://registry.npmjs.org/@portmem/cli-linux-x64/-/cli-linux-x64-0.2.0.tgz"
-      sha256 "ec7b618861f40de083b6937175d2f0727c5c61fdf89f8e77eededaf5dfbb0d58"
+      url "https://registry.npmjs.org/@portmem/cli-linux-x64/-/cli-linux-x64-0.2.1.tgz"
+      sha256 "c5b0ce1dd9f1664dd9c85c974349d70d5d5bc8cba3c8ec69ee5607e06e622a0e"
     end
   end
 
